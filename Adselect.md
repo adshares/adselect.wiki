@@ -1,22 +1,24 @@
 1) Zapytanie o campanie:
-    Request
-     [
+```
+Request
+    [
         {
             'request_id':'id'
-            'filters':{
-                'required':[{
-                    'banner_keyword':'',
-                    'banner_filter':''
+            'banner_filters':{
+                'require':[{
+                    'keyword':'',
+                    'filter':''
                 },],
-                'excluded':[{
-                    'banner_keyword':'',
-                    'banner_filter':''
+                'exclude':[{
+                    'keyword':'',
+                    'filter':''
                 },]
             },
             'userid':'',
             'impression_keywords':[]
         },
     ]
+```
 
     Response
     1) Wybieram takie banery, na ktorych mozna najwiecej zatobic
@@ -34,22 +36,24 @@
 
 2) Update danych:
     1) Campania update danych:
+```
     {
         'campaign_id':'',
-        'filters':{
-            'required': [{
-                'impression_keyword':'',
-                'impression_filter':''
+        'impression_filters':{
+            'require': [{
+                'keyword':'',
+                'filter':''
             }],
-            'excluded':[{
-                'impression_keyword':'',
-                'impression_filter':''
+            'exclude':[{
+                'keyword':'',
+                'filter':''
             }],
         }
+        'campaign_keywords': {}
         banners:[
             {
                 'id':'',
-                'banner_keyword':{},
+                'banner_keywords':{},
             },
         ]
     ]
