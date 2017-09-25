@@ -2,10 +2,11 @@
 ```
 Request
 [
-    {
+        {
         "request_id": 0,
         "publisher_id": 1,
         "user_id": "yiwbeuylmikngkm7izhjwvqehtnjhg",
+        "banner_size": "728x90",
         "keywords": {
             "tid": "yiwbeuylmikngkm7izhjwvqehtnjhg",
             "screen_width": 1920,
@@ -42,15 +43,7 @@ Request
             "banner_size": "728x90"
         },
         "banner_filters": {
-            "require": [
-                {
-                    "keyword": "banner_size",
-                    "filter": {
-                        "type": "=",
-                        "args": "728x90"
-                    }
-                }
-            ],
+            "require": [],
             "exclude": []
         }
     },
