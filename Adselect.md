@@ -1,23 +1,60 @@
 1) Zapytanie o campanie:
 ```
 Request
-    [
-        {
-            'request_id':'id'
-            'banner_filters':{
-                'require':[{
-                    'keyword':'',
-                    'filter':''
-                },],
-                'exclude':[{
-                    'keyword':'',
-                    'filter':''
-                },]
-            },
-            'userid':'',
-            'impression_keywords':[]
+[
+    {
+        "request_id": 0,
+        "publisher_id": 1,
+        "user_id": "yiwbeuylmikngkm7izhjwvqehtnjhg",
+        "keywords": {
+            "tid": "yiwbeuylmikngkm7izhjwvqehtnjhg",
+            "screen_width": 1920,
+            "screen_height": 1080,
+            "inframe": "no",
+            "host": "website.priv",
+            "path": "website.priv\/",
+            "context_lorem ipsum": 1,
+            "context_lipsum": 1,
+            "context_lorem": 1,
+            "context_ipsum": 1,
+            "context_text": 1,
+            "context_generate": 1,
+            "context_generator": 1,
+            "context_facts": 1,
+            "context_information": 1,
+            "context_what": 1,
+            "locale": "pl",
+            "browser_name": "chrome",
+            "browser_version": "60.0",
+            "platform_name": "win",
+            "platform_version": "10",
+            "device_type": "desktop",
+            "geo_continent_code": "EU",
+            "geo_country_code": "DE",
+            "geo_country_code3": "DEU",
+            "geo_country_name": "Germany",
+            "geo_region": "05",
+            "geo_city": "Frankfurt Am Main",
+            "geo_postal_code": "60314",
+            "geo_latitude": 50.11370086669922,
+            "geo_longitude": 8.711899757385254,
+            "zone": "website.priv\/1",
+            "banner_size": "728x90"
         },
-    ]
+        "banner_filters": {
+            "require": [
+                {
+                    "keyword": "banner_size",
+                    "filter": {
+                        "type": "=",
+                        "args": "728x90"
+                    }
+                }
+            ],
+            "exclude": []
+        }
+    },
+]
 ```
 
     Response
@@ -37,37 +74,93 @@ Request
 2) Update danych:
     1) Campania update danych:
 ```
+    [
     {
-        'campaign_id':'',
-        'impression_filters':{
-            'require': [{
-                'keyword':'',
-                'filter':''
-            }],
-            'exclude':[{
-                'keyword':'',
-                'filter':''
-            }],
-        }
-        'campaign_keywords': {}
-        banners:[
+        "campaign_id": "adshares2.priv\/662223a0ca9a45e69d2012a874bfd260",
+        "advertiser_id": "adshares2.priv\/1",
+        "time_start": 1506337992,
+        "time_end": 1508929992,
+        "filters": {
+            "require": [
+                {
+                    "keyword": "platform_name",
+                    "filter": {
+                        "type": "=",
+                        "args": "linux"
+                    }
+                }
+            ],
+            "exclude": []
+        },
+        "keywords": {
+            "source_host": "adshares2.priv",
+            "adshares_address": "0001-00000002-BB2D",
+            "landing_host": "example.com",
+            "landing_url": "http:\/\/example.com\/"
+        },
+        "banners": [
             {
-                'id':'',
-                'banner_keywords':{},
+                "banner_id": "d9cb085e668b48eebf3a5a0e90a3af65",
+                "keywords": {
+                    "banner_size": "250x250",
+                    "type": "image"
+                }
             },
+            {
+                "banner_id": "fc19fe00bf8e47a1a6e36e08a59aacfe",
+                "keywords": {
+                    "banner_size": "468x60",
+                    "type": "image"
+                }
+            }
         ]
-    ]
+    },
+]
 
     2) Update banerow za ktore zostalo zaplacone lub nie
 
     [
-            {
-                'banner_id':'',
-                'impression_keywords':{},
-                'paid_amount':''
-                'userid':''
-            }
-    ]
+    {
+        "event_id": 1029,
+        "banner_id": "24309404525f4125a16d255c49681129",
+        "keywords": {
+            "tid": "ca2581794c8b30890d18a33b89984959",
+            "screen_width": 1920,
+            "screen_height": 1080,
+            "inframe": "no",
+            "host": "website.priv",
+            "path": "website.priv\/",
+            "context_lorem ipsum": 1,
+            "context_lipsum": 1,
+            "context_lorem": 1,
+            "context_ipsum": 1,
+            "context_text": 1,
+            "context_generate": 1,
+            "context_generator": 1,
+            "context_facts": 1,
+            "context_information": 1,
+            "context_what": 1,
+            "locale": "pl",
+            "browser_name": "chrome",
+            "browser_version": "60.0",
+            "platform_name": "win",
+            "platform_version": "10",
+            "device_type": "desktop",
+            "geo_continent_code": "EU",
+            "geo_country_code": "DE",
+            "geo_country_code3": "DEU",
+            "geo_country_name": "Germany",
+            "geo_region": "05",
+            "geo_city": "Frankfurt Am Main",
+            "geo_postal_code": "60314",
+            "geo_latitude": 50.11370086669922,
+            "geo_longitude": 8.711899757385254
+        },
+        "paid_amount": 0,
+        "user_id": "ca2581794c8b30890d18a33b89984959",
+        "publisher_id": "asdasd"
+    }
+]
 
 3) Format filtrow
     Filters:
